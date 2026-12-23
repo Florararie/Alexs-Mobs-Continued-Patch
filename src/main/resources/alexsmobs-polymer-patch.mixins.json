@@ -1,0 +1,35 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "eu.pb4.alexsmobspatch.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "ClientboundSetEntityDataPacketMixin",
+    "ClientboundSetPassengersPacketMixin",
+    "DisplayInvoker",
+    "EntityBaldEagleMixin",
+    "EntityCaimanMixin",
+    "EntityHummingbirdAccessor",
+    "EntityManedWolfMixin",
+    "EntityOrcaMixin",
+    "EntitySectionMixin",
+    "EntitySetDeltaMovementMixin",
+    "LevelAddParticleMixin",
+    "LivingEntityMixin",
+    "LoomMenuMixin",
+    "ModEntityCollisionMixin",
+    "ServerGamePacketListenerImplMixin",
+    "ServerLevelMixin",
+    "ServerPlayerGameModeMixin",
+    "StraddleboardCollisionMixin",
+    "mod.AMBlockPosMixin",
+    "mod.IHurtableMultipartMixin",
+    "mod.AlexsMobsFabricMixin",
+    "mod.DeferredRegisterEntryMixin",
+    "mod.GrizzlyBearAIAprilFoolsMixin",
+    "mod.VineLassoUtilMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

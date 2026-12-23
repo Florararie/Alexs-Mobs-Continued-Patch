@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "alexsmobs-polymer-patch",
+  "version": "${version}",
+  "name": "Polymer Patch for Alex's Mobs Continued",
+  "description": "Server-side compatibility layer for Alex's Mobs Continued using Polymer.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["eu.pb4.alexsmobspatch.AlexsMobsPatch"]
+  },
+  "mixins": ["alexsmobs-polymer-patch.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.1",
+    "java": ">=25",
+    "fabric-api": "*",
+    "polymer-core": ">=0.16.5",
+    "polymer-blocks": ">=0.16.5",
+    "polymer-resource-pack": ">=0.16.5",
+    "polymer-resource-pack-extras": ">=0.16.5",
+    "polymer-virtual-entity": ">=0.16.5",
+    "alexsmobs": ">=2.3.0"
+  }
+}

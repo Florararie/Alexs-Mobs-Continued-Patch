@@ -27,6 +27,7 @@
     "mod.AlexsMobsFabricMixin",
     "mod.DeferredRegisterEntryMixin",
     "mod.GrizzlyBearAIAprilFoolsMixin",
+    "mod.ServerEventsMixin",
     "mod.VineLassoUtilMixin"
   ],
   "injectors": {

@@ -953,7 +953,9 @@ public final class EntityVisuals {
 
         // The other mobs: one item model per part of each model and each texture variant.
         for (var asset : MOB_ASSETS) {
-            for (var texture : asset.textures().entrySet()) {
+            // Several texture maps use Map.of, whose iteration order changes each JVM run.
+            // Sort the entries so the atlas and generated files keep a stable order.
+            for (var texture : new java.util.TreeMap<>(asset.textures()).entrySet()) {
                 String variant = texture.getKey();
                 String prefix = variant.isEmpty() ? asset.key() : asset.key() + "_" + variant;
                 var loaded = loadSheet(builder, atlas, prefix, texture.getValue());
@@ -1310,6 +1312,8 @@ public final class EntityVisuals {
                 paths.add(name);
             }
         });
+        // forEachResource order is not fixed, so sort the equipment paths before building models.
+        java.util.Collections.sort(paths);
         for (var path : paths) {
             var matcher = java.util.regex.Pattern.compile("^/?assets/([^/]+)/equipment/([^/]+)\\.json$")
                     .matcher(path);
